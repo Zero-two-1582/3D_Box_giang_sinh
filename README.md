@@ -1,6 +1,5 @@
 # Hộp quà 3D
 ---
-Source Code Gốc: [3D Gift](https://github.com/bobbyroe/Simple-Particle-Effects/blob/main/index.js) 
 
 > Video Demo: [Xem tại đây](https://www.tiktok.com/@dr.gifter306/video/7525000191292804370)
 
